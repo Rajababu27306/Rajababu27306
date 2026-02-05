@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**Rajababu27306/Rajababu27306** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi there 👋 I'm Rajababu  
 
-Here are some ideas to get you started:
+🌐 Frontend Web Developer | HTML • CSS • JavaScript  
+🎓 Student | 🚀 Learning by Building  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 About Me  
+I am passionate about creating **responsive, user-friendly, and interactive websites** using core web technologies.
+
+- 🔭 Currently building **HTML, CSS & JavaScript projects**
+- 🌱 Learning **Advanced JavaScript & React**
+- 🎯 Goal: Become a **Professional Frontend Developer**
+- 💡 I believe in **practice > theory**
+- ⚡ Fun fact: I enjoy fixing UI bugs more than writing new code 😄
+- 
